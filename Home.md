@@ -1,8 +1,8 @@
 # Methods needed
 
-* POST event
+* POST event IMPLEMENTED
 * GET event/id
-* GET event
+* GET event IMPLEMENTED
 * POST user
 * POST userSignUp
 * GET userSignUp/eventid
