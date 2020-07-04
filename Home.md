@@ -5,5 +5,5 @@
 * GET event IMPLEMENTED
 * POST user IMPLEMENTED
 * POST userSignUp IMPLEMENTED
-* GET userSignUp/eventid
+* GET userSignUp/eventid IMPLEMENTED
 * DELETE userSignUp?eventId,userId
