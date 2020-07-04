@@ -3,7 +3,7 @@
 * POST event IMPLEMENTED
 * GET event/id
 * GET event IMPLEMENTED
-* POST user
-* POST userSignUp
+* POST user IMPLEMENTED
+* POST userSignUp IMPLEMENTED
 * GET userSignUp/eventid
 * DELETE userSignUp?eventId,userId
